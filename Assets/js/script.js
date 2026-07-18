@@ -69,7 +69,6 @@ async function fetchPosts() {
         const data = await apiRequest(POST_URL, {}, "Error Fetching blogs");
         createPostCard(data);
     }catch{
-
     }
 }
 
